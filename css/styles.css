@@ -1,0 +1,10 @@
+:root{
+  --brand:#0d6efd;
+}
+html{scroll-behavior:smooth}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; padding-top:70px}
+.skill-card{border:1px solid #e9ecef;border-radius:8px;background:#fff}
+.card-img-top{object-fit:cover;height:200px}
+@media(min-width:992px){.card-img-top{height:160px}}
+/* small visual touch */
+.card:hover{transform:translateY(-4px);transition:transform .18s}
